@@ -1,0 +1,6 @@
+{
+  "name": "Skycast Pro",
+  "description": "A feature-rich weather portal with 7-day forecast, location-based weather tracking, user registration, and search history.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
